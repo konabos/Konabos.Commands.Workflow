@@ -1,0 +1,12 @@
+{
+    "namespace": "Konabos.Commands.Workflow",
+    "items": {
+        "includes": [
+            {
+                "name": "WorkflowPanel",
+                "path": "/sitecore/content/Applications/Content Editor/Ribbons/Chunks/Workflow/WorkflowPanel",
+                "database": "core"
+            }
+        ]
+    }
+}
